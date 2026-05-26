@@ -1,0 +1,197 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f172a;
+  color:white;
+}
+
+/* Navbar */
+
+.navbar{
+  background:#111827;
+  padding:15px 0;
+}
+
+.nav-link{
+  color:white !important;
+  margin-left:20px;
+  position:relative;
+}
+
+.nav-link::after{
+  content:'';
+  position:absolute;
+  width:0%;
+  height:2px;
+  background:#f59e0b;
+  left:0;
+  bottom:0;
+  transition:0.3s;
+}
+
+.nav-link:hover::after{
+  width:100%;
+}
+
+/* Hero Section */
+
+.hero-section{
+
+  background-image:
+  url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1600&auto=format&fit=crop');
+
+  background-size:cover;
+
+  background-position:center;
+
+  height:90vh;
+}
+
+.overlay{
+
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,0.6);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-title{
+  font-size:70px;
+  font-weight:700;
+}
+
+.hero-text{
+  font-size:24px;
+  margin:20px 0;
+}
+
+.hero-btn{
+  padding:15px 40px;
+  border-radius:50px;
+  transition:0.3s;
+}
+
+.hero-btn:hover{
+  transform:scale(1.1);
+}
+
+/* Features */
+
+.features{
+  background:#111827;
+}
+
+.feature-box{
+
+  padding:30px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.05);
+
+  backdrop-filter:blur(10px);
+
+  transition:0.4s;
+}
+
+.feature-box:hover{
+
+  transform:translateY(-10px);
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Products */
+
+.section-title{
+  font-size:50px;
+  font-weight:700;
+}
+
+.search-box{
+
+  padding:15px 20px;
+
+  border-radius:50px;
+
+  border:none;
+}
+
+/* Product Card */
+
+.product-card{
+
+  background:white;
+
+  border:none;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  transition:0.4s;
+
+  color:black;
+}
+
+.product-card:hover{
+
+  transform:translateY(-10px);
+
+  box-shadow:0 15px 30px rgba(0,0,0,0.5);
+}
+
+.product-card img{
+
+  height:250px;
+
+  object-fit:cover;
+
+  transition:0.5s;
+}
+
+.product-card:hover img{
+  transform:scale(1.1);
+}
+
+.card-body{
+  padding:20px;
+}
+
+/* Cart */
+
+.total-box{
+
+  background:#111827;
+
+  padding:20px;
+
+  border-radius:15px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero-title{
+    font-size:40px;
+  }
+
+  .hero-text{
+    font-size:18px;
+  }
+
+  .section-title{
+    font-size:35px;
+  }
+
+}
